@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Registration</title>
+</head>
+<body>
+    <h1>Employee Registration Form</h1>
+
+    <form>
+        <h2>Personal Details</h2>
+
+        <label>Employee Name:</label>
+        <input type="text" placeholder="Enter you name"/>
+
+        <label>Email:</label>
+        <input type="email" placeholder="Enter you email"/>
+
+        <label>Password:</label>
+        <input type="password" placeholder="Enter password"/>
+
+        <label>Date of  Birth:</label>
+        <input type="date"/>
+        <br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="Male">Male
+        <input type="radio" name="gender" value="Female">Female
+        <br><br>
+
+        <h2>Professional Details</h2>
+
+        <label>Employee ID:</label>
+        <input type="text" placeholder="Enter Employee ID">
+        <br><br>
+
+        <label>Department:</label>
+        <select>
+            <option>Select Department</option>
+            <option>Development</option>
+            <option>Testing</option>
+            <option>HR</option>
+            <option>Support</option>
+        </select>
+
+        <br><br>
+
+        <label>Skills:</label>
+        <input type="checkbox" value="Java">Java
+        <input type="checkbox" value="SQL">MySQL
+        <input type="checkbox" value="Angular">Angular
+        <br><br>
+        <label>Address:</label>
+        <br>
+        <textarea rows="4" cols="30" placeholder="Enter your address"></textarea>
+        <br><br>
+        
+        <button type="submit">Registration</button>
+        <button type="reset">Clear</button>
+    </form>
+    
+</body>
+</html>
